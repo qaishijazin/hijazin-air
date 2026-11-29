@@ -1,0 +1,20 @@
+# Build output
+target/
+*.class
+*.jar
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+
+# Local data created by the program
+bookings.txt
+
+# OS files
+.DS_Store
+Thumbs.db
